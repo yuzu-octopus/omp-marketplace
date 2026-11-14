@@ -21,6 +21,19 @@
       "homepage": "https://github.com/yuzu-octopus/omp-chatroom",
       "repository": "https://github.com/yuzu-octopus/omp-chatroom",
       "license": "MIT"
+    },
+    {
+      "name": "omp-stats-tui",
+      "description": "Fullscreen local usage-stats panel for omp: twelve screens, charts, request inspector.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/yuzu-octopus/omp-stats-tui",
+        "path": "."
+      },
+      "category": "development",
+      "homepage": "https://github.com/yuzu-octopus/omp-stats-tui",
+      "repository": "https://github.com/yuzu-octopus/omp-stats-tui",
+      "license": "MIT"
     }
   ]
 }
