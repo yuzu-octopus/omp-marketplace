@@ -1,6 +1,6 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "yuzu-plugins",
+  "name": "yuzus-plugins",
   "owner": {
     "name": "yuzu-octopus"
   },

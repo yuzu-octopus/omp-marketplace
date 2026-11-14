@@ -1,10 +1,10 @@
-# yuzu-plugins
+# yuzus-plugins
 
 Shared omp marketplace. One `add`, then install any plugin by name:
 
 ```sh
 omp plugin marketplace add https://github.com/yuzu-octopus/omp-marketplace
-omp plugin install omp-agent-chatroom@yuzu-plugins
+omp plugin install omp-agent-chatroom@yuzus-plugins
 omp plugin doctor
 ```
 
