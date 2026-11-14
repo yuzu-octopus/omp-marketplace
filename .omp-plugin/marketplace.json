@@ -1,0 +1,26 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "yuzu-plugins",
+  "owner": {
+    "name": "yuzu-octopus"
+  },
+  "metadata": {
+    "description": "omp plugins: agent chatroom, stats TUI, and the tools around them.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "omp-agent-chatroom",
+      "description": "In-process multi-agent chatroom: claim board, bounded chat, blocking waits.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/yuzu-octopus/omp-chatroom",
+        "path": "plugin"
+      },
+      "category": "development",
+      "homepage": "https://github.com/yuzu-octopus/omp-chatroom",
+      "repository": "https://github.com/yuzu-octopus/omp-chatroom",
+      "license": "MIT"
+    }
+  ]
+}
