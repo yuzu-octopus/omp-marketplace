@@ -5,7 +5,7 @@
     "name": "yuzu-octopus"
   },
   "metadata": {
-    "description": "omp plugins: agent chatroom, stats TUI, and the tools around them.",
+    "description": "Plugins by Yuzu Octopus to solve daily issues and enhance the omp experience.",
     "version": "0.1.0"
   },
   "plugins": [

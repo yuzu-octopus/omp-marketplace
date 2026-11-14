@@ -1,6 +1,6 @@
-# yuzus-plugins
+# Yuzu's Plugins
 
-Shared omp marketplace. One `add`, then install any plugin by name:
+Plugins by Yuzu Octopus to solve daily issues and enhance the omp experience. One `add`, then install any plugin by name:
 
 ```sh
 omp plugin marketplace add https://github.com/yuzu-octopus/omp-marketplace
