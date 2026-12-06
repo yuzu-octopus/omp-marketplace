@@ -26,7 +26,7 @@ Fullscreen local usage-stats panel for omp: twelve screens, charts, request insp
 omp plugin install omp-stats-tui@yuzus-plugins
 ```
 
-Restart the session after installing or upgrading (extension modules load once per session tree). Verify with `omp plugin doctor` or `omp plugin list`.
+Requires omp **≥ 19.2** (0.2.0+ targets the reactive host UI; older hosts refuse it at load).
 
 | Plugin | What | Source |
 |---|---|---|
